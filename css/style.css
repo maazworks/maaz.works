@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: 'coolvetica', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+.navbar{
+background: rgba(0, 0, 0, 0.041);
+}
+
+.slider{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    margin: 40px;
+    margin-left: 270px;
+    border-color: black;
+}
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 30px;
+}
+
+footer {
+    /* background-color: #b91a1a; */
+    color: rgb(189, 189, 189);
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-family: 'coolvetica', Tahoma, Geneva, Verdana, sans-serif;
+}
